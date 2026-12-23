@@ -2,7 +2,8 @@
 
 This chat produced the design for a post-apocalyptic mecha-depot looter shooter prototype in Unity, plus one C# adapter script for Meta avatars and voice.
 
-- Full chat export: [docs/CONVERSATION_EXPORT.md](docs/CONVERSATION_EXPORT.md)
+- Full chat export (one Markdown file, public, no login): https://drive.google.com/file/d/188xSx40w2ukdObuxjbhHBLKMATppnEyi/view
+- Drive folder with the export, README and script: https://drive.google.com/drive/folders/1peRU3wtbNmF0Z5zfSkzQj-l0kaZloO35
 - Adapter script: [Assets/Scripts/Platform/PlayerPlatformAdapter.cs](Assets/Scripts/Platform/PlayerPlatformAdapter.cs)
 
 ## What is here
